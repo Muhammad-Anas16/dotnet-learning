@@ -1,4 +1,4 @@
-# C# Fundamentals Practice
+# C# Learning & Practice
 
 ### 1. Create a Console Project
 
