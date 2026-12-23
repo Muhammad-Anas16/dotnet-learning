@@ -1,0 +1,14 @@
+C:\Users\MUHAMMAD ANAS\Desktop\CSharp-Learning\bin\Debug\net10.0\CSharp-Learning.exe
+C:\Users\MUHAMMAD ANAS\Desktop\CSharp-Learning\bin\Debug\net10.0\CSharp-Learning.deps.json
+C:\Users\MUHAMMAD ANAS\Desktop\CSharp-Learning\bin\Debug\net10.0\CSharp-Learning.runtimeconfig.json
+C:\Users\MUHAMMAD ANAS\Desktop\CSharp-Learning\bin\Debug\net10.0\CSharp-Learning.dll
+C:\Users\MUHAMMAD ANAS\Desktop\CSharp-Learning\bin\Debug\net10.0\CSharp-Learning.pdb
+C:\Users\MUHAMMAD ANAS\Desktop\CSharp-Learning\obj\Debug\net10.0\CSharp-Learning.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MUHAMMAD ANAS\Desktop\CSharp-Learning\obj\Debug\net10.0\CSharp-Learning.AssemblyInfoInputs.cache
+C:\Users\MUHAMMAD ANAS\Desktop\CSharp-Learning\obj\Debug\net10.0\CSharp-Learning.AssemblyInfo.cs
+C:\Users\MUHAMMAD ANAS\Desktop\CSharp-Learning\obj\Debug\net10.0\CSharp-Learning.csproj.CoreCompileInputs.cache
+C:\Users\MUHAMMAD ANAS\Desktop\CSharp-Learning\obj\Debug\net10.0\CSharp-Learning.dll
+C:\Users\MUHAMMAD ANAS\Desktop\CSharp-Learning\obj\Debug\net10.0\refint\CSharp-Learning.dll
+C:\Users\MUHAMMAD ANAS\Desktop\CSharp-Learning\obj\Debug\net10.0\CSharp-Learning.pdb
+C:\Users\MUHAMMAD ANAS\Desktop\CSharp-Learning\obj\Debug\net10.0\CSharp-Learning.genruntimeconfig.cache
+C:\Users\MUHAMMAD ANAS\Desktop\CSharp-Learning\obj\Debug\net10.0\ref\CSharp-Learning.dll
